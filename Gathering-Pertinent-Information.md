@@ -3,7 +3,7 @@
 | 1.  | Materials Used | |
 |     |- Plastic Box ||
 |     |-High Speed 12V DC Motor| |
-|     |- Paper Knife|       The working principle of a vegetable cutter is based on the use of rotating blades or discsto chop vegetables quickly and efficiently, making food preparation faster and easier.|  https://youtu.be/U0AQhhNjosY|
+|     |- Paper Knife|       The working principle of a vegetable cutter is based on the use of rotating blades or discs to chop vegetables quickly and efficiently, making food preparation faster and easier.|  https://youtu.be/U0AQhhNjosY|
 |     |- M Seal|
 |     |- 12V Adaptor / Battery|
 |2.|Components Used|
