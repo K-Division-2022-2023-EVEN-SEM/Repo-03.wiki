@@ -18,37 +18,37 @@ Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
 
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|9|Datum|+|++|-|
-|Ease of use|7|Datum|--|++|-|
-|Portability|3|Datum|0|-|+|
-|Use of standard parts|6|Datum|-|0|+|
-|Cost|9|Datum|--|-|+|
-|Score(+)| | |9|32|12|
-|Score(-)| | |-26|-6|-16|
-|Total|28|0|-17|26|-4|
+|Safety|9|--|++|-|Datum|
+|Ease of use|7|+|+|+|Datum|
+|Portability|3|++|+|+|Datum|
+|Use of standard parts|6|++|++|++|Datum|
+|Cost|9|+|+|+|Datum|
+|Score(+)||28|43|25|0|
+|Score(-)||18|0|9|0|
+|Total|28|10|43|16|0|
 
 
 Task 3 : Justification for the scores given
 
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----------|---------|---------------|---------------------------|
+||Safety|9(--)|
+||Ease of Use|7(+)|
+|1|Portability|3(++)|Reference|
+||Use of Standard Parts|6(++)|
+||Cost|3(++)|
+||Safety|9(++)|
+||Ease of Use|7(+)|
+|2|Portability|3(+)|
+||Use of Standard Parts|6(++)|
+||Cost|3(+)|
+||Safety|9(-)|
+||Ease of Use|7(+)|
+|3|Portability|3(+)|
+||Use of Standard Parts|6(++)|
+||Cost|3(+)|
 ||Safety|Datum|
 ||Ease of Use|Datum|
-|1|Portability|Datum|Reference|
+|4|Portability|Datum|
 ||Use of Standard Parts|Datum|
 ||Cost|Datum|
-||Safety||
-||Ease of Use||
-|2|Portability||
-||Use of Standard Parts||
-||Cost||
-||Safety||
-||Ease of Use||
-|3|Portability||
-||Use of Standard Parts||
-||Cost||
-||Safety||
-||Ease of Use||
-|4|Portability||
-||Use of Standard Parts||
-||Cost||
