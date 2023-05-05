@@ -29,47 +29,26 @@ Activity 2.2  : Subsystem List
 
 Activity 3  : Interaction Details 
 
-|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|Subsystem 5|Subsystem 7|Subsystem 8|Subsystem 9|
-|-|-|-|-|-|-|-|-|
-|Spatial|-|-|-|-|-|-|-|
-|Data|-|-|-|-|-|-|-|
-|Material|-|-|-|-|-|-|-|
-Subsystem 2 | Subsystem 1 | Subsystem 3 | Subsystm 4 | Subsystem 5 | Subsystem 6 | Subsystem 7 | Subsystem 8 | Subsystem 9|
-Spatial | | | | | | |  ||
-Data | | | | | | | | |
-Material | | | | | | | | |
-  |   |   |   |   |   |   |   |  
-Subsystem 3 | Subsystem 1 | Subsystem 2 | Subsystem 4 | Subsystem 5 | Subsystem 6 | Subsystem 7 | Subsystem 8 | Subsystem 9|
-Spatial | | | | | | |  ||
-Data | | | | | | | | |
-Material | | | | | | | | |
-  |   |   |   |   |   |   |   |  
-Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 5 | Subsystem 6 | Subsystem 7 | Subsystem 8 | Subsystem 9|
-Spatial | | | | | | |  ||
-Data | | | | | | | | |
-Material | | | | | | | | |
-  |   |   |   |   |   |   |   |  
-Subsystem 5 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 | Subsystem 6 | Subsystem 7 | Subsystem 8 | Subsystem 9|
-Spatial | | | | | | |  ||
-Data | | | | | | | | |
-Material | | | | | | | | |
-  |   |   |   |   |   |   |   |  
-Subsystem 6 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 | Subsystem 5 | Subsystem 7 | Subsystem 8 | Subsystem 9|
-Spatial | | | | | | |  ||
-Data | | | | | | | | |
-Material | | | | | | | | |
-  |   |   |   |   |   |   |   |  
-Subsystem 7 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 | Subsystem 5 | Subsystem 6 | Subsystem 8 | Subsystem 9|
-Spatial | | | | | | |  ||
-Data | | | | | | | | |
-Material | | | | | | | | |
-  |   |   |   |   |   |   |   |  
-Subsystem 8 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 | Subsystem 5 | Subsystem 6 | Subsystem 7 | Subsystem 9|
-Spatial | | | | | | |  | |
-Data |  |  | |  | | |  ||
-Material | | |  |  | |  | | |
-  |   |   |   |   |   |   |   |  
-Subsystem 9 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 | Subsystem 5 | Subsystem 6 | Subsystem 7 | Subsystem 8|
-Spatial |  | | | | | | | |
-Data | | | | | | | ||
-Material | | | | | | | ||
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Subsystem 1 | Subsystem 2 | Subsystem 3
+-- | -- | --
+Spatial | FALSE | FALSE
+Data | TRUE | TRUE
+Material | FALSE | FALSE
+  |   |  
+Subsystem 2 | Subsystem 1 | Subsystem 3
+Spatial | FALSE | FALSE
+Data | TRUE | FALSE
+Material | FALSE | FALSE
+  |   |  
+Subsystem 3 | Subsystem 1 | Subsystem 2
+Spatial | FALSE | FALSE
+Data | TRUE | FALSE
+Material | FALSE | TRUE
+
+<!--EndFragment-->
+</body>
+</html>
