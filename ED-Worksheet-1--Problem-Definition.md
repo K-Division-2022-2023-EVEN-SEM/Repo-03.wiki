@@ -5,21 +5,17 @@ Design and develop a portable vegetable cutter that enables users to quickly and
 
 |S1.No|              Questions           |      Answers        | Objective | Function |Constraint |
 |-----|----------------------------------|---------------------|-----------|----------|-----------|
-|1|What types of vegetables can be cut with a vegetable cutter?|All types of vegetables can be cut|Yes
-|2|Should it automatic/semi-automatic/manual ?|Automatic/semi-automatic |Yes||
-|3|What is your budget ?|Under 5000 Rs| ||Yes
-|4|What should be the battery capacity ?|12Volts|||Yes|
-|5|What colour do you want ?|Any Colour|Yes
-|6|Should be there a provision to change blades ?|Yes| |Yes
-|7|How many blades?|2|||Yes
-|8|What type of blades?|shredding/slicing blade|Yes
-|9|Do you want to switch between the size of the slices?|Yes between small and large||yes
-|10|Do you want to specific blades to make finger chips ?|Yes||Yes
-|11|Do you need a digital screen for the control system?|Yes||Yes
-|12|What should be the material of the container?|Plastic|Yes
-|14|What should the weight of the  machine ?|Should not be more than 1kg|||Yes|
-|15|What should be the durability?| 1 year|||yes
-|17|Do you want shredding, grating and mincing ?|Yes||Yes
+|1|Should it automatic/semi-automatic?|Automatic |Yes||
+|2|What is your budget ?|Under 5000 Rs| ||Yes
+|3|What should be the battery capacity ?|12Volts|||Yes|
+|4|What colour do you want ?|Any Colour|Yes
+|5|Should be there a provision to change blades ?|Yes| |Yes
+|6|How many blades?|2|||Yes
+|7|What type of blades?|shredding/slicing blade|Yes
+|8|What should be the material of the container?|Plastic|Yes
+|9|What should the weight of the  machine ?|Should not be more than 1kg|||Yes|
+|10|What should be the durability?| 1 year|||yes
+
 
 
 
