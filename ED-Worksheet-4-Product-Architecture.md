@@ -19,32 +19,31 @@ Activity 2.2  : Subsystem List
 |1|Handling the vegetable|
 |2|Slicing the vegetable|
 |3|Controlling unit|
-|4|Storage|
+|4|Storage |
 
 
 
 Activity 3  : Interaction Details 
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-Subsystem 1 | Subsystem 2 | Subsystem 3
--- | -- | --
-Spatial | FALSE | FALSE
-Data | TRUE | TRUE
-Material | FALSE | FALSE
-  |   |  
-Subsystem 2 | Subsystem 1 | Subsystem 3
-Spatial | FALSE | FALSE
-Data | TRUE | FALSE
-Material | FALSE | FALSE
-  |   |  
-Subsystem 3 | Subsystem 1 | Subsystem 2
-Spatial | FALSE | FALSE
-Data | TRUE | FALSE
-Material | FALSE | TRUE
 
-<!--EndFragment-->
-</body>
-</html>
+Handling the vegetable | Slicing the vegetable| Controlling unit| Storage 
+-- | -- | -- | --
+Spatial | | |
+Data | | Yes|
+Material | Yes | | Yes
+  |   |   |  
+Slicing the vegetable| Handling the vegetable | Controlling unit|Storage 
+Spatial |  |  | 
+Data |  | Yes |
+Material | Yes |  | Yes
+  |   |   |  
+Controlling unit| Handling the vegetable| Slicing the vegetable | Storage 
+Spatial |  |  | 
+Data | Yes  |  Yes | Yes 
+Material | |  | 
+  |   |   |  
+Storage | Handling the vegetable| Slicing the vegetable|Controlling unit
+Spatial | | |
+Data |  |  | Yes 
+Material | Yes | Yes |
