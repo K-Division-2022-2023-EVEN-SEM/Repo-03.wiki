@@ -23,6 +23,9 @@
 |6| Rubber pieces |
 |7| Small wheel|
 |8|Switch |
-
+|S1.No| Components or Parts used |Principle| links|
+|1|Wooden piece|
+|2| small blades|Hand crank mechanism|https://www.youtube.com/watch?v=sYDhxf51ckU|
+|3| super glue|
 
 
