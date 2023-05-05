@@ -16,15 +16,11 @@ Activity 2.2  : Subsystem List
 
 |SL. No.|Subsystem|
 |---|----|
-|1|Detect the vegetable|
-|2|Hold the vegetable|
-|3|Provision to change the blades|
-|4|Chopping|
-|5|Switch on and switch off|
-|6|Speed controller|
-|7|Container to hold chopped vegetable|
-|8|Process termination indication|
-|9|Cleaning the container|
+|1|Handling the vegetable|
+|2|Slicing the vegetable|
+|3|Controlling unit|
+|4|Storage|
+
 
 
 Activity 3  : Interaction Details 
