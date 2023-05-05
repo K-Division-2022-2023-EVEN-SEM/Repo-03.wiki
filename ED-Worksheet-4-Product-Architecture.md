@@ -1,6 +1,4 @@
-Product Architecture-
-
-Activity 2.1  : Functional Clustering 
+# Functional Clustering 
 
 ||Vegetable Cutter||
 |-|-|-|
@@ -12,7 +10,7 @@ Activity 2.1  : Functional Clustering
 |||Process termination indication|
 
 
-Activity 2.2  : Subsystem List
+# Subsystem List
 
 |SL. No.|Subsystem|
 |---|----|
@@ -23,7 +21,7 @@ Activity 2.2  : Subsystem List
 
 
 
-Activity 3  : Interaction Details 
+# Interaction Details 
 
 
 
