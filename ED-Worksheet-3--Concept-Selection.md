@@ -14,8 +14,7 @@
 
 
 
-Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
-
+# Pugh Chart
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
 |Safety|9|--|++|-|Datum|
