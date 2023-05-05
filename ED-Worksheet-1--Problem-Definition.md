@@ -1,3 +1,6 @@
+#Need statement 
+Design and develop a portable vegetable cutter that enables users to quickly and easily chop and  slice vegetables 
+
 # Objectives, Functions and Constraints 
 
 |S1.No|              Questions           |      Answers        | Objective | Function |Constraint |
@@ -16,7 +19,7 @@
 |12|What should be the material of the container?|Plastic|Yes
 |14|What should the weight of the  machine ?|Should not be more than 1kg|||Yes|
 |15|What should be the durability?| 1 year|||yes
-+|17|Do you want shredding, grating and mincing ?|Yes||Yes
+|17|Do you want shredding, grating and mincing ?|Yes||Yes
 
 
 
