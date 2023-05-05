@@ -1,4 +1,5 @@
 # Functions from user and designer perspective
+
 |Serial number|Functions from User Perspective|Functions from Designer perspective|
 |-------------|-------------------------------|-----------------------------------|
 |1|Chop vegetables |Detect the vegetable|
@@ -11,11 +12,11 @@
 |8||Process termination indication
 |9||Cleaning the container 
 
-                                                             #  Function Tree
+#  Function Tree
 ![image](https://user-images.githubusercontent.com/131253864/236290311-1f61424c-241d-47c0-b6d2-60da3f4edc52.png)
 
                                              
-                                                            #  Morphological Chart 
+#  Morphological Chart 
 
 |Serial Number | Subfunctions | Means 1 | Means 2| Means 3| Means 4|
 |--------------|--------------|---------|--------|--------|--------|
