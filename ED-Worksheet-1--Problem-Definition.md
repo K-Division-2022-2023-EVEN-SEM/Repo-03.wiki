@@ -1,3 +1,5 @@
+# Objectives, Functions and Constraints 
+
 |S1.No|              Questions           |      Answers        | Objective | Function |Constraint |
 |-----|----------------------------------|---------------------|-----------|----------|-----------|
 |1|What types of vegetables can be cut with a vegetable cutter?|All types of vegetables can be cut|Yes
@@ -20,6 +22,6 @@
 
 
 
-                                                   PROBLEM DEFINITION 
+# Problem defintion 
 
 The problem addressed is the lack of an affordable and lightweight vegetable cutter that can be easily transported and used at home or while traveling. The solution is a portable and semi-automatic vegetable cutter that weighs less than 1kg and costs less than 5000RS, which would enable users to chop vegetables quickly and easily, without requiring excessive physical effort. Such a tool would help users save time and effort in the kitchen while promoting healthy eating habits, and it can also be used by people on the go who need a compact and convenient tool for preparing meals.
