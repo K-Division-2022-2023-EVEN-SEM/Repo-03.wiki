@@ -30,7 +30,13 @@ Cost | Datum | cheap as the parts are available.
 
 ## SELECTED DESIGN
 
+
+
+
 ## PRODUCT ARCHITECTURE
+
+
+
 
 ## FUNCTION CLUSTERING
 
