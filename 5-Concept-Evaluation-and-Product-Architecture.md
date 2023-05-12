@@ -58,24 +58,24 @@ Hold the vegetable |   | Process termination indication |   |   | is done
 
 Handling the vegetable | Slicing the vegetable | Controlling unit | Storage
 -- | -- | -- | --
-Spatial | FALSE | FALSE | FALSE
-Data | FALSE | TRUE | FALSE
-Material | TRUE | FALSE | TRUE
+Spatial |  | | 
+Data |  | TRUE | 
+Material | TRUE | | TRUE
   |   |   |  
 Slicing the vegetable | Handling the vegetable | Controlling unit | Storage
-Spatial | FALSE | FALSE | FALSE
-Data | FALSE | TRUE | FALSE
-Material | TRUE | FALSE | TRUE
+Spatial || |
+Data | | TRUE |
+Material | TRUE |  | TRUE
   |   |   |  
 Controlling unit | Handling the vegetable | Slicing the vegetable | Storage
-Spatial | FALSE | FALSE | FALSE
+Spatial | |  |
 Data | TRUE | TRUE | TRUE
-Material | FALSE | FALSE | FALSE
+Material || |
   |   |   |  
 Storage | Handling the vegetable | Slicing the vegetable | Controlling unit
-Spatial | FALSE | FALSE | FALSE
-Data | FALSE | FALSE | TRUE
-Material | TRUE | TRUE | FALSE
+Spatial |  | |
+Data | |  | TRUE
+Material | TRUE | TRUE | 
 
 
 
